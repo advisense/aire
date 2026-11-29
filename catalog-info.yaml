@@ -5,6 +5,6 @@ metadata:
   name: aire
   description: "AI reverse engineering harness for Claude Code and Codex."
 spec:
-  type: demo  # service | website | library | tool | demo
+  type: tool  # service | website | library | tool | demo
   lifecycle: experimental  # experimental (demo/PoC) | production | deprecated
   owner: cdr  # owning team or business unit, lowercase
